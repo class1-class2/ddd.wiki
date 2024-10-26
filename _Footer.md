@@ -1,0 +1,1 @@
+https://sites.google.com/view/how-to-with-new-sites/insert/tables
